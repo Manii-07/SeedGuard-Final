@@ -1,0 +1,6 @@
+.runtime/
+.seatguard/
+__pycache__/
+*.py[cod]
+evaluation.csv
+seatguard-trials.csv

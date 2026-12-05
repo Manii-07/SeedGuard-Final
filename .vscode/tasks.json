@@ -1,0 +1,57 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "SeatGuard: Run webcam app",
+      "type": "process",
+      "command": "${workspaceFolder}\\.runtime\\python.exe",
+      "args": ["-m", "seatguard"],
+      "options": {
+        "cwd": "${workspaceFolder}",
+        "env": { "MPLCONFIGDIR": "${workspaceFolder}\\.runtime\\mpl-cache" }
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "SeatGuard: Run simulated demo",
+      "type": "process",
+      "command": "${workspaceFolder}\\.runtime\\python.exe",
+      "args": ["-m", "seatguard", "--demo"],
+      "options": {
+        "cwd": "${workspaceFolder}",
+        "env": { "MPLCONFIGDIR": "${workspaceFolder}\\.runtime\\mpl-cache" }
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "SeatGuard: Open live Testing & Results",
+      "type": "process",
+      "command": "${workspaceFolder}\\.runtime\\python.exe",
+      "args": ["-m", "seatguard", "--testing"],
+      "options": {
+        "cwd": "${workspaceFolder}",
+        "env": { "MPLCONFIGDIR": "${workspaceFolder}\\.runtime\\mpl-cache" }
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "SeatGuard: Run Testing & Results demo",
+      "type": "process",
+      "command": "${workspaceFolder}\\.runtime\\python.exe",
+      "args": ["-m", "seatguard", "--demo", "--testing", "--sample-set"],
+      "options": {
+        "cwd": "${workspaceFolder}",
+        "env": { "MPLCONFIGDIR": "${workspaceFolder}\\.runtime\\mpl-cache" }
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "SeatGuard: Verify policy tests",
+      "type": "process",
+      "command": "${workspaceFolder}\\.runtime\\python.exe",
+      "args": ["-m", "unittest", "discover", "-s", "tests", "-v"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": []
+    }
+  ]
+}
